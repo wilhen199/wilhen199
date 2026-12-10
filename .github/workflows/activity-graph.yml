@@ -1,8 +1,6 @@
 name: Update Readme with Activity Graph
 
 on:
-  schedule:
-    - cron: '*/8 * * * *'
   workflow_dispatch:
 
 jobs:
